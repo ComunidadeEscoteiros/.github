@@ -19,7 +19,7 @@ Explore our repositories and discover the tools and resources developed by the c
 
 Join us and follow our work:
 
-- **Discord:** [Join our community](https://discord.gg/escoteieros)
+- **Discord:** [Join our community](https://discord.gg/escoteiros)
 - **GitHub:** [Explore our repositories](https://github.com/ComunidadeEscoteiros)
 
 ---
